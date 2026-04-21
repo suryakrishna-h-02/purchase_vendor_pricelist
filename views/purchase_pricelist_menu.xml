@@ -1,0 +1,10 @@
+<odoo>
+
+    <menuitem
+        id="menu_purchase_native_pricelist"
+        name="Pricelists"
+        parent="purchase.menu_purchase_products"
+        action="product.product_pricelist_action2"
+        sequence="30"/>
+
+</odoo>
